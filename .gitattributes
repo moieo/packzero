@@ -1,0 +1,28 @@
+# Normalize line endings for text files in the repository.
+* text=auto eol=lf
+
+# C sources and headers: LF everywhere, diff as text.
+*.c     text eol=lf diff=c
+*.h     text eol=lf diff=c
+*.md    text eol=lf diff=markdown
+*.txt   text eol=lf
+*.csv   text eol=lf
+*.py    text eol=lf
+*.sh    text eol=lf
+*.yml   text eol=lf
+*.yaml  text eol=lf
+*.lua   text eol=lf
+Makefile            text eol=lf
+meson.build         text eol=lf
+meson_options.txt   text eol=lf
+CMakeLists.txt      text eol=lf
+
+# Windows scripts keep CRLF so they run in cmd.exe / Windows PowerShell 5.1.
+*.bat   text eol=crlf
+*.cmd   text eol=crlf
+*.ps1   text eol=crlf
+
+# Binary assets (if any are added later).
+*.png binary
+*.jpg binary
+*.zip binary

@@ -1,0 +1,81 @@
+# Build directories
+build/
+_build/
+out/
+
+# Object files and binaries
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.so.*
+*.dylib
+*.dll
+*.exe
+*.out
+*.elf
+*.hex
+*.bin
+
+# Compiler / linker side files
+*.d
+*.gcno
+*.gcda
+*.gcov
+*.i
+*.s
+*.su
+*.aux
+*.swp
+*~
+
+# Keil MDK / C51 / C251 outputs
+*.uvguix.*
+*.uvoptx
+*.uvprojx
+*.lst
+*.m51
+*.lnp
+*.plg
+*.dep
+*.crf
+*.d
+*.o
+*.iex
+*.tra
+
+# IAR outputs
+Debug/
+Release/
+settings/
+*.ewp
+*.eww
+*.ewd
+*.map
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+CTestTestfile.cmake
+Testing/
+compile_commands.json
+
+# Meson
+meson-logs/
+meson-private/
+meson-info/
+meson-uninstalled/
+subprojects/packagecache/
+
+# xmake
+.xmake/
+.xmake-cache/
+
+# Editors / IDEs / OS
+.vs/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
