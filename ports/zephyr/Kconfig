@@ -1,0 +1,7 @@
+# packzero Kconfig
+config PACKZERO
+	bool "packzero zero-allocation MessagePack codec"
+	default y
+	help
+	  Enables packzero, a freestanding, heap-free MessagePack encoder/decoder
+	  for MCUs. It uses no Zephyr services and is safe in task and ISR context.

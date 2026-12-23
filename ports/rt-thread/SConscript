@@ -1,0 +1,12 @@
+# RT-Thread SConscript for packzero.
+# Add `-I` for the packzero include dir and build the single source file.
+from building import *
+
+cwd  = GetCurrentDir()
+root = cwd + '/../..'
+
+src = Glob(root + '/src/*.c')
+inc = [root + '/include', cwd]
+
+group = DefineGroup('packzero', src, depend=['PKG_USING_PACKZERO'], CPPPATH=inc)
+Return('group')

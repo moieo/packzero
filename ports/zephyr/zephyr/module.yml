@@ -1,0 +1,5 @@
+# Zephyr module manifest for packzero.
+name: packzero
+build:
+  cmake: .
+  kconfig: Kconfig
